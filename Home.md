@@ -1,1 +1,1 @@
-Welcome to the dotori wiki!
+Welcome to the daramG wiki!
